@@ -25,7 +25,7 @@ Multiple linear regression was used to examine their statistical relationship wi
 - Stunting showed a **positive statistically significant association** with infant mortality.
 - Overweight showed a **negative statistically significant association** with infant mortality.
 - The regression model produced an **R² of 0.917**, explaining approximately 91.7% of the variation in infant mortality in the study data.
-- Model diagnostics were conducted using the **Breusch–Pagan test, Durbin–Watson statistic and Variance Inflation Factor (VIF)**.
+- Model diagnostics were conducted using the **Breusch–Pagan test, Durbin–Watson statistic, and Variance Inflation Factor (VIF)**.
 
 ## 🔬 Methodology
 
@@ -37,7 +37,7 @@ Annual secondary data covering **2010–2021** were analyzed.
 
 A multiple linear regression model was fitted:
 
-`Infant Mortality Rate = β₀ + β₁(Stunting) + β₂(Overweight) + ε`
+**Infant Mortality Rate = β₀ + β₁(Stunting) + β₂(Overweight) + ε**
 
 ### Model Diagnostics
 
